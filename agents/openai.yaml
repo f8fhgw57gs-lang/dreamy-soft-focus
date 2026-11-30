@@ -1,0 +1,4 @@
+interface:
+  display_name: "奶油朦胧柔焦"
+  short_description: "复现整幅柔焦、奶油低反差的梦幻照片，支持原构图换脸与新场景"
+  default_prompt: "使用 $dreamy-soft-focus 按参考图制作朦胧柔焦照片；若是替换主体，保留原图角度、构图、比例、表情和道具。"
